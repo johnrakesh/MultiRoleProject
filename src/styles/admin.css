@@ -1,0 +1,309 @@
+/* Page Wrapper */
+.dashboard-wrapper {
+  padding: 30px;
+  background-color: #f8fafc;
+  min-height: 100vh;
+  font-family: "Inter", system-ui, sans-serif;
+}
+
+/* Page Title */
+.dashboard-title {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 25px;
+}
+
+/* Section Cards */
+.admin-section {
+  background-color: white;
+  padding: 24px;
+  border-radius: 14px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.05);
+  margin-bottom: 30px;
+}
+
+/* Fade Animations */
+.fade-in {
+  animation: fadeUp 0.6s ease forwards;
+}
+
+.delay {
+  animation-delay: 0.2s;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ---------------- TABLE STYLES ---------------- */
+
+.admin-table-container h3 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #0f172a;
+  margin-bottom: 12px;
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+
+.admin-table thead {
+  background-color: #f1f5f9;
+}
+
+.admin-table th {
+  padding: 12px;
+  text-align: left;
+  font-weight: 600;
+  color: #334155;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.admin-table td {
+  padding: 12px;
+  border-bottom: 1px solid #e2e8f0;
+  color: #475569;
+}
+
+.admin-table tbody tr:hover {
+  background-color: #f8fafc;
+  transition: background 0.2s ease;
+}
+
+/* ---------------- BUTTONS ---------------- */
+
+.edit-btn,
+.save-btn,
+.danger {
+  padding: 6px 12px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 0.75rem;
+  font-weight: 600;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.edit-btn {
+  background-color: #2563eb;
+  color: white;
+}
+
+.save-btn {
+  background-color: #16a34a;
+  color: white;
+}
+
+.danger {
+  background-color: #dc2626;
+  color: white;
+}
+
+.edit-btn:hover,
+.save-btn:hover,
+.danger:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* ---------------- SELECT ---------------- */
+
+.status-select {
+  padding: 6px 10px;
+  border-radius: 8px;
+  border: 1px solid #cbd5f5;
+  background-color: #f8fafc;
+  font-size: 0.8rem;
+}
+
+.status-select:disabled {
+  background-color: #e5e7eb;
+  cursor: not-allowed;
+}
+
+/* Action Cell */
+.action-cell {
+  display: flex;
+  gap: 8px;
+}
+
+
+.admin-card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 14px;
+  color: #0f172a;
+}
+
+.admin-card input,
+.admin-card select {
+  padding: 10px;
+  font-size: 0.85rem;
+  border-radius: 8px;
+  border: 1px solid #cbd5f5;
+}
+
+.admin-card input:focus,
+.admin-card select:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+/* PRIMARY ADMIN ACTION BUTTON */
+.primary-action-btn {
+  width: 100%;
+  margin-top: 14px;
+  padding: 14px;
+  border-radius: 12px;
+  border: none;
+  background: linear-gradient(135deg, #2563eb, #1e40af);
+  color: white;
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  cursor: pointer;
+  box-shadow: 0 12px 25px rgba(37, 99, 235, 0.45);
+  transition: 
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    background 0.2s ease;
+}
+
+/* Hover */
+.primary-action-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 18px 35px rgba(37, 99, 235, 0.6);
+}
+
+/* Active (click feeling) */
+.primary-action-btn:active {
+  transform: translateY(0);
+  box-shadow: 0 10px 18px rgba(37, 99, 235, 0.4);
+}
+
+/* Focus (accessibility) */
+.primary-action-btn:focus {
+  outline: none;
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.3);
+}
+
+/* Loading state */
+.primary-action-btn.loading {
+  background: linear-gradient(135deg, #64748b, #475569);
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+/* Admin card already styled – this improves form alignment */
+
+.admin-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Inputs & Select – equal width & centered */
+.admin-form input,
+.admin-form select {
+  width: 280px;
+  padding: 8px 10px;
+  font-size: 0.85rem;
+  border-radius: 6px;
+  border: 1px solid #cbd5f5;
+  background-color: #ffffff;
+}
+
+.admin-form input:focus,
+.admin-form select:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+/* Small & Simple button */
+.simple-action-btn {
+  margin-top: 6px;
+  padding: 6px 14px;
+  font-size: 0.8rem;
+  border-radius: 6px;
+  border: 1px solid #2563eb;
+  background-color: #ffffff;
+  color: #2563eb;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+/* Hover – subtle */
+.simple-action-btn:hover {
+  background-color: #2563eb;
+  color: white;
+}
+
+/* Disabled */
+.simple-action-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Horizontal form row */
+.admin-form-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+/* Equal width for inputs & select */
+.admin-form-row input,
+.admin-form-row select {
+  width: 220px;
+  height: 40px;
+  padding: 0px 10px;
+  font-size: 0.85rem;
+  line-height: 1,25rem;
+  border-radius: 6px;
+  border: 1px solid #cbd5f5;
+  background-color: #ffffff;
+  box-sizing: border-box;
+}
+
+.admin-form-row input:focus,
+.admin-form-row select:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+/* Small & simple button */
+.simple-action-btn {
+  height: 38px;
+  padding: 0 14px;
+  font-size: 0.8rem;
+  border-radius: 6px;
+  border: 1px solid #2563eb;
+  background-color: #ffffff;
+  color: #2563eb;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.simple-action-btn:hover {
+  background-color: #2563eb;
+  color: #ffffff;
+}
+
+.simple-action-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
